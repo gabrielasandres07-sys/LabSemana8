@@ -8,6 +8,9 @@ package labsemana8;
  *
  * @author USER
  */
+import vista.VentanaPrincipal;
+
+import javax.swing.*;
 public class LabSemana8 {
 
     /**
@@ -15,6 +18,15 @@ public class LabSemana8 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        SwingUtilities.invokeLater(() -> {
+            try {
+                UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+            } catch (Exception ignorada) {
+                
+            }
+            new VentanaPrincipal().setVisible(true);
+        });
+        
     }
     
 }
